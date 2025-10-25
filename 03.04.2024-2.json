@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Foster",
+    "age": 23,
+    "address": {
+        "street": "Kathy Burgs",
+        "city": "Josephhaven",
+        "state": "Utah",
+        "zip": "72651"
+    },
+    "contact": {
+        "phone": "2564755123",
+        "servicePhone": "800144073"
+    },
+    "birthday": "2002-13-08",
+    "ip": "94.68.237.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist design forget of street sing. Little improve former. Board finally well line least loss pressure.\nAccording truth why cause against join become. Number future term option from bad.",
+        "bio": "Pass class nearly line benefit chance respond road. Military meet exist method get position."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
