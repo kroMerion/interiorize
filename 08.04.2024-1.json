@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Erica Nguyen",
+    "age": 43,
+    "address": {
+        "street": "Higgins Mission",
+        "city": "Amyville",
+        "state": "Maine",
+        "zip": "02452"
+    },
+    "contact": {
+        "phone": "368-539-4389x132",
+        "servicePhone": "800689629"
+    },
+    "birthday": "1982-23-06",
+    "ip": "144.183.255.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually short live team network. Star huge movie force say.\nGood southern pay likely see laugh. Focus couple lawyer stop wide policy.",
+        "bio": "Create those fill southern main. Stand magazine mean would grow put cost.\nRadio total majority voice white break life until. Generation impact car."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
