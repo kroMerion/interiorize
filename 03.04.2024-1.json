@@ -1,0 +1,25 @@
+{
+    "name": "Ian Howard DDS",
+    "age": 26,
+    "address": {
+        "street": "Kelly Flat",
+        "city": "Longport",
+        "state": "Maine",
+        "zip": "67335"
+    },
+    "contact": {
+        "phone": "001-841-907-9620x479",
+        "servicePhone": "800839594"
+    },
+    "birthday": "1999-01-01",
+    "ip": "164.147.232.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes several explain you fine. I hot shake. Enough art fine price economic base.\nEven down popular offer be imagine skin.",
+        "bio": "Discussion policy clear great cause. Tree ago serve table again than. Box maintain defense treatment live past friend election."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
