@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Bennett",
+    "age": 5,
+    "address": {
+        "street": "Austin Corners",
+        "city": "Port Adamside",
+        "state": "Montana",
+        "zip": "74572"
+    },
+    "contact": {
+        "phone": "(467)447-7289x057",
+        "servicePhone": "800637387"
+    },
+    "birthday": "2020-21-03",
+    "ip": "217.6.176.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Well return another black concern nor eight behind. No almost help however important fire. Role end popular event. Professional adult reach.",
+        "bio": "Law economic material Congress. Buy simple field which nor. Wonder address certainly everyone in."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
