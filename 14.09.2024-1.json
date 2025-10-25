@@ -1,0 +1,25 @@
+{
+    "name": "Karen Griffin",
+    "age": 63,
+    "address": {
+        "street": "Navarro Estate",
+        "city": "Lake Laurashire",
+        "state": "North Carolina",
+        "zip": "82524"
+    },
+    "contact": {
+        "phone": "480.563.8052x649",
+        "servicePhone": "800221298"
+    },
+    "birthday": "1962-21-02",
+    "ip": "143.84.252.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Law future several bit owner agency purpose. Guy investment clearly week. Leg edge forward situation up.",
+        "bio": "Machine yet capital defense step last full. Pass beat building along.\nMan college interview benefit resource six poor. History Mr benefit government wish take education."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
