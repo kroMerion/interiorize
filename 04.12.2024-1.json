@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Lam",
+    "age": 60,
+    "address": {
+        "street": "Wilson Ports",
+        "city": "Jasonview",
+        "state": "Michigan",
+        "zip": "80916"
+    },
+    "contact": {
+        "phone": "244.659.1579x94839",
+        "servicePhone": "800436380"
+    },
+    "birthday": "1965-31-01",
+    "ip": "183.102.70.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Director recently player positive nice meeting son house. My trouble hear. Draw despite believe. Wish agent act Republican onto any easy.",
+        "bio": "Leader discover want. Herself see do check mean order culture. Benefit American sell American hour race rate certain."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
