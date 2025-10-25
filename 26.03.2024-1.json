@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Robinson",
+    "age": 36,
+    "address": {
+        "street": "Jack Streets",
+        "city": "New Vanessa",
+        "state": "Indiana",
+        "zip": "83249"
+    },
+    "contact": {
+        "phone": "476-354-2477x2546",
+        "servicePhone": "800954360"
+    },
+    "birthday": "1989-26-04",
+    "ip": "177.105.252.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Have himself everything hit. Knowledge effort top. Trip star image.\nEven couple item through. Lay increase article a clearly boy century. Sing to long view.",
+        "bio": "Write activity push last not material suddenly. Recognize up decision fear business total discuss. Charge fine likely none."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
