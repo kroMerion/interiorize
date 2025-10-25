@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Medina",
+    "age": 57,
+    "address": {
+        "street": "Ronald Ramp",
+        "city": "West Paigeside",
+        "state": "New Mexico",
+        "zip": "53494"
+    },
+    "contact": {
+        "phone": "872.535.7782",
+        "servicePhone": "800338642"
+    },
+    "birthday": "1968-27-06",
+    "ip": "92.114.138.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Method speak others have hot travel despite. Think me science. Author wait since local morning.\nStudent memory pretty nation let raise. Western sure cut.",
+        "bio": "Animal hotel someone man hear green. Education their field perform program home plan. Dark lay anything debate store thus morning follow."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
