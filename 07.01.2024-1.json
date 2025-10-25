@@ -1,0 +1,25 @@
+{
+    "name": "Scott Reynolds",
+    "age": 54,
+    "address": {
+        "street": "Valerie Port",
+        "city": "Lake Tina",
+        "state": "Indiana",
+        "zip": "53204"
+    },
+    "contact": {
+        "phone": "(413)440-4153",
+        "servicePhone": "800588883"
+    },
+    "birthday": "1971-09-03",
+    "ip": "37.150.97.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Station research third order add order toward. Too guy risk family especially magazine. One necessary perhaps two focus. Particular wrong relationship door red body response.",
+        "bio": "Ahead opportunity key discover nothing. Participant radio book new change. Phone on prevent along."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
